@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Argus Intelligence — Meet your thinking partner</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Playfair+Display:wght@600;700;900&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+  <div class="logo">
+    <span class="mark"></span>
+    <span>Argus Intelligence</span>
+  </div>
+
+  <nav>
+    <ul class="nav-list">
+      <li class="nav-item">
+        <button class="dropdown-toggle">Meet Argus <span class="arrow">▾</span></button>
+        <div class="dropdown">
+          <a href="#">Argus</a>
+          <a href="#">Argus Code</a>
+          <a href="#">AI Models</a>
+        </div>
+      </li>
+
+      <li class="nav-item">
+        <button class="dropdown-toggle">Platform <span class="arrow">▾</span></button>
+        <div class="dropdown">
+          <a href="#">Overview</a>
+          <a href="#">Developer Docs</a>
+          <a href="#">API</a>
+        </div>
+      </li>
+
+      <li class="nav-item">
+        <button class="dropdown-toggle">Solutions <span class="arrow">▾</span></button>
+        <div class="dropdown">
+          <a href="#">AI Agents</a>
+          <a href="#">Code Modernization</a>
+          <a href="#">Developers</a>
+          <a href="#">Customer Service</a>
+          <a href="#">Education</a>
+          <a href="#">Financial Services</a>
+        </div>
+      </li>
+
+      <li class="nav-item">
+        <button class="dropdown-toggle">Pricing <span class="arrow">▾</span></button>
+        <div class="dropdown">
+          <a href="#">Overview</a>
+          <a href="#">Max Plan</a>
+          <a href="#">Developers</a>
+          <a href="#">Team Plan</a>
+          <a href="#">Enterprise Plan</a>
+        </div>
+      </li>
+
+      <li class="nav-item">
+        <button class="dropdown-toggle">Learn <span class="arrow">▾</span></button>
+        <div class="dropdown">
+          <a href="#">Courses</a>
+          <a href="#">Developers</a>
+          <a href="#">Customer Reviews</a>
+          <a href="#">Events</a>
+        </div>
+      </li>
+    </ul>
+  </nav>
+
+  <div class="actions">
+    <button class="btn ghost">Contact sales</button>
+    <a href="../public/templates/signup.html" class="signup-btn">Sign Up</a>
+  </div>
+</header>
+
+  <!-- Right side video -->
+  <section class="hero">
+  <!-- LEFT SIDE -->
+  <div class="hero-left">
+    <div class="eyebrow">Product / Overview</div>
+
+    <h1>Meet your<br />thinking partner</h1>
+
+    <p class="lead">
+      Tackle any big, bold, bewildering challenge with Argus. Fast, private,
+      and engineered for real-time decision-making at scale.
+    </p>
+
+    <div class="prompt">
+      <div class="icon">A</div>
+      <input
+  type="text"
+  id="userInput"
+  class="input-box"
+  placeholder="How can I help you today?"
+  autocomplete="off"/>
+      <button class="ask-btn">Ask Argus ↑</button>
+    </div>
+
+    <!-- Tags + Dropdowns all inside left -->
+    <div class="tag-wrapper">
+      <div class="tags">
+        <div class="tag" data-dropdown="write">✍️ Write</div>
+        <div class="tag" data-dropdown="learn">📚 Learn</div>
+        <div class="tag" data-dropdown="code">&lt;/&gt; Code</div>
+      </div>
+
+      <!-- Dropdowns -->
+      <div class="dropdown-container" id="write-dropdown">
+        <div class="dropdown-header">
+          <span>✍️ Write</span>
+          <button class="close-btn">&times;</button>
+        </div>
+        <ul>
+          <li>Help me develop a unique voice for an audience</li>
+          <li>Improve my writing style</li>
+          <li>Brainstorm creative ideas</li>
+        </ul>
+      </div>
+
+      <div class="dropdown-container" id="learn-dropdown">
+        <div class="dropdown-header">
+          <span>📚 Learn</span>
+          <button class="close-btn">&times;</button>
+        </div>
+        <ul>
+          <li>Explain a complex topic simply</li>
+          <li>Help me make sense of these ideas</li>
+          <li>Prepare for an exam or interview</li>
+        </ul>
+      </div>
+
+      <div class="dropdown-container" id="code-dropdown">
+        <div class="dropdown-header">
+          <span>&lt;/&gt; Code</span>
+          <button class="close-btn">&times;</button>
+        </div>
+        <ul>
+          <li>Explain a programming concept</li>
+          <li>Look over my code and give me tips</li>
+          <li>Vibe code with me</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- RIGHT SIDE -->
+  <div class="hero-right">
+    <video autoplay muted loop playsinline preload="auto" id="hero-bg-video">
+      <source src="/public/videos/gpt.ai.mp4" type="video/mp4" />
+      Your browser does not support HTML5 video.
+    </video>
+  </div>
+</section>
+
+<!-- ===================== -->
+<!-- NEXT SECTION (Overview) -->
+<!-- ===================== -->
+<section class="overview">
+  <div class="overview-left">
+    <p class="eyebrow">Technology / Vision</p>
+    <h2>Built for scale.<br />Optimized for intelligence.</h2>
+    <p class="overview-text">
+      Argus is engineered to operate at the speed of thought.  
+      From neural optimization to real-time analytics, every  
+      layer of our architecture adapts intelligently — enabling  
+      seamless collaboration between human insight and AI precision.
+    </p>
+  </div>
+
+  <div class="overview-right">
+    <canvas id="dotCanvas"></canvas>
+  </div>
+</section>
+
+<!-- ===================== -->
+<!-- HOW YOU CAN USE ARGUS SECTION -->
+<!-- ===================== -->
+<section class="how-use">
+  <div class="how-content">
+    <div class="icon-container">
+      <!-- Replace this SVG with your preferred minimal icon -->
+      <svg class="hand-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="white" stroke-width="2">
+        <path d="M32 12c0 6-2 12-6 16l6 10 6-10c-4-4-6-10-6-16z" />
+        <circle cx="32" cy="32" r="30" stroke="rgba(255,255,255,0.1)" stroke-width="1" />
+      </svg>
+    </div>
+
+    <h2 class="how-heading">How you can use Argus</h2>
+    <canvas id="neuralCanvas"></canvas>
+  </div>
+</section>
+
+<!-- ===================== -->
+<!-- EXPLORE WITH ARGUS SECTION -->
+<!-- ===================== -->
+<!-- ===================== -->
+<!-- EXPLORE WITH ARGUS SECTION -->
+<!-- ===================== -->
+<section class="explore-section">
+  <!-- TAB MENU -->
+  <div class="tab-menu">
+    <button class="tab active" data-tab="learn">🌐 Learn</button>
+    <button class="tab" data-tab="code">💻 Code</button>
+    <button class="tab" data-tab="research">🔍 Research</button>
+    <button class="tab" data-tab="analyze">📊 Analyze</button>
+    <button class="tab" data-tab="create">✏️ Create</button>
+  </div>
+
+  <!-- ===================== -->
+<!-- ARGUS STUDY SECTION -->
+<!-- ===================== -->
+<section class="study-section">
+  <div class="study-wrapper">
+    <!-- LEFT SIDE -->
+    <div class="study-left">
+      <div class="prompt-card">
+        <h3>Prompt</h3>
+        <p>
+          Design a comprehensive study guide with summaries, practice questions,
+          and memory aids from my course materials.
+        </p>
+      </div>
+
+      <div class="attachments-card">
+        <h3>Attachments</h3>
+        <div class="file-list">
+          <div class="file-item">
+            <div>
+              <strong>Study Notes</strong>
+              <p>4 MB</p>
+            </div>
+            <button class="file-type">DOC</button>
+          </div>
+          <div class="file-item">
+            <div>
+              <strong>Psych 101 Syllabus</strong>
+              <p>1.2 MB</p>
+            </div>
+            <button class="file-type">PDF</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="study-right">
+      <div class="pdf-container">
+        <iframe
+  src="../public/Docs/AI_Research_Summary_ChatGPT.pdf"
+  frameborder="0"
+  title="Psychology Study Guide"
+></iframe>
+    </div>
+    </div>
+  </div>
+</section>
+<!-- Inspiration Section -->
+<section class="thinking-section">
+  <div class="thinking-content">
+    <div class="pulse-circle"></div>
+    <h2 class="thinking-title">Keep thinking with Argus</h2>
+  </div>
+</section>
+
+<!-- Fullscreen Video Section -->
+<section class="video-showcase">
+  <video autoplay muted loop playsinline id="showcaseVideo">
+    <source src="../public/videos/future.ai.mp4" type="video/mp4" />
+    Your browser does not support HTML5 video.
+  </video>
+</section>
+
+<!-- Problem Solvers Section -->
+<section class="problem-solvers">
+  <div class="problem-container">
+    <!-- Unique Animated Art -->
+    <div class="animated-orbit">
+      <div class="core"></div>
+      <div class="orbit orbit-1"></div>
+      <div class="orbit orbit-2"></div>
+    </div>
+
+    <!-- Title -->
+    <h2 class="problem-title">The AI for problem solvers</h2>
+
+    <!-- Subtext -->
+    <p class="download-label">Download the desktop app:</p>
+
+    <!-- OS Buttons -->
+    <div class="os-buttons">
+      <button class="os-btn">macOS</button>
+      <button class="os-btn">Windows</button>
+      <button class="os-btn">Windows (arm64)</button>
+    </div>
+  </div>
+</section>
+<!-- Ask Argus Section -->
+<section class="ask-section">
+  <div class="ask-container">
+    <h2 class="ask-title">What problem are you up against?</h2>
+    <div class="ask-box">
+      <input
+        type="text"
+        id="askInput"
+        placeholder="How can I help you today?"
+        readonly
+      />
+      <button class="ask-btn">Ask Argus ↑</button>
+    </div>
+  </div>
+</section>
+
+<!-- Argus Models Section -->
+<section class="models-section">
+  <div class="models-wrapper">
+    <div class="real-cloud" aria-hidden="true">
+      <svg
+        class="cloud-svg"
+        viewBox="0 0 120 90"
+        xmlns="http://www.w3.org/2000/svg"
+        fill="none"
+        stroke="white"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <!-- Main Cloud -->
+        <path
+          d="M85 50H40a15 15 0 0 1 0-30
+             18 18 0 0 1 35-5
+             12 12 0 0 1 10 35Z"
+        />
+        <!-- Small Cloud -->
+        <path
+          d="M60 70H35a8 8 0 0 1 0-16
+             10 10 0 0 1 20 2
+             7 7 0 0 1 5 14Z"
+        />
+      </svg>
+    </div>
+     <h2 class="models-title">Argus Models</h2>
+  </div>
+  </div>
+</section>
+
+    <section class="model-section">
+  <div class="model-card">
+    <div class="model-left">
+      <h2>Opus 4.1</h2>
+    </div>
+    <div class="model-right">
+      <p class="model-desc">
+        Maximum reasoning power for your most complex challenges and strategic decisions.
+      </p>
+      <div class="model-tags">
+        <span>Deep research</span>
+        <span>Complex reasoning</span>
+        <span>System architecture</span>
+      </div>
+      <button class="details-btn">Model details <span class="arrow">→</span></button>
+    </div>
+  </div>
+
+  <div class="model-card">
+    <div class="model-left">
+      <h2>Sonnet 4.5</h2>
+    </div>
+    <div class="model-right">
+      <p class="model-desc">
+        Smartest model, designed for the work you do every day.
+      </p>
+      <div class="model-tags">
+        <span>Writing tasks</span>
+        <span>Fast analysis</span>
+        <span>Task automation</span>
+      </div>
+      <button class="details-btn">
+        Model details <span class="arrow">→</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="model-card">
+    <div class="model-left">
+      <h2>Haiku 3.0</h2>
+    </div>
+    <div class="model-right">
+      <p class="model-desc">
+        Fastest model, a lightweight version of our most powerful AI.
+      </p>
+      <div class="model-tags">
+        <span>Rapid responses</span>
+        <span>Real-time tools</span>
+        <span>Efficiency</span>
+      </div>
+      <button class="details-btn">
+        Model details <span class="arrow">→</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-logo">
+      <h2>Argus</h2>
+      <div class="footer-search">
+        <input type="text" placeholder="How can I help you today?" />
+        <button>↑</button>
+      </div>
+      <div class="footer-buttons">
+        <button>⚡ Write</button>
+        <button>📘 Learn</button>
+        <button>💻 Code</button>
+      </div>
+    </div>
+
+    <div class="footer-columns">
+      <div class="footer-col">
+        <h4>PRODUCTS</h4>
+        <ul>
+          <li><a href="#">Argus Core</a></li>
+          <li><a href="#">Argus Cloud</a></li>
+          <li><a href="#">Enterprise</a></li>
+          <li><a href="#">Pricing</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>SOLUTIONS</h4>
+        <ul>
+          <li><a href="#">AI Systems</a></li>
+          <li><a href="#">Automation</a></li>
+          <li><a href="#">Data Intelligence</a></li>
+          <li><a href="#">Security</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>LEARN</h4>
+        <ul>
+          <li><a href="#">Docs</a></li>
+          <li><a href="#">Tutorials</a></li>
+          <li><a href="#">Community</a></li>
+          <li><a href="#">Events</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>COMPANY</h4>
+        <ul>
+          <li><a href="../public/templates/contact.html">Contact</a></li>
+          <li><a href="../public/templates/terms.html">Terms & Conditions</a></li>
+          <li><a href="../public/templates/privacy.html">Privacy</a></li>
+          <li><a href="../public/templates/support.html">Support</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Argus Intelligence</p>
+    <div class="footer-icons">
+      <a href="#">X</a>
+      <a href="#">LinkedIn</a>
+      <a href="#">YouTube</a>
+      <a href="#">Instagram</a>
+    </div>
+  </div>
+</footer>
+</div>
+</section>
+
+
+
+
+
+
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
